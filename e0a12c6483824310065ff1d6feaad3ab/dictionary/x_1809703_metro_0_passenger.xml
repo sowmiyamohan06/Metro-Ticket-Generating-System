@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="9698232c838a8310065ff1d6feaad38b" label="Passenger" max_length="40" name="x_1809703_metro_0_passenger" type="collection"/>
+</database>

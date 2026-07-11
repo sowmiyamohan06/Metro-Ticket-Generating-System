@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="02b5a364838a8310065ff1d6feaad31a" label="Metro Stations" max_length="40" name="x_1809703_metro_0_metro_stations" type="collection"/>
+</database>

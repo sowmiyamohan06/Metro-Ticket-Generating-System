@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6f662fa4838a8310065ff1d6feaad3f3" label="Metro Tickets" max_length="40" name="x_1809703_metro_0_metro_tickets" type="collection"/>
+</database>
